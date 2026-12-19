@@ -1,4 +1,8 @@
-# 🧠 NeuroAgent — RAG Document Chatbot
+# NexusRAG — Retrieval-Augmented Document Intelligence
+
+**Portfolio scope:** Local service; hardened file ingestion and access configuration, with passing CI and a container build. Public multi-user deployment requires document isolation and operations validation.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-green?logo=fastapi)](https://fastapi.tiangolo.com)

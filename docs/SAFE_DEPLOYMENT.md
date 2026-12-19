@@ -27,3 +27,5 @@ python -m pytest tests/ -q
 ```
 
 The first command is offline. Full API/model tests, authenticated integration tests, request-body limits at a reverse proxy, rate limits, backup/restore, monitoring, and separate user-level authorization are required before public production hosting.
+
+The default API unit tests mock retrieval components so they run without downloading models; they do not replace end-to-end model inference or real database testing. Full model dependencies, external integrations and system resource requirements must be verified before exposing the service.

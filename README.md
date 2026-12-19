@@ -1,6 +1,8 @@
 # NexusRAG — Retrieval-Augmented Document Intelligence
 
-**Portfolio scope:** Local service; hardened file ingestion and access configuration, with passing CI and a container build. Public multi-user deployment requires document isolation and operations validation.
+A FastAPI retrieval service that ingests documents, splits text into chunks, indexes embeddings in ChromaDB, and retrieves context for document Q&A. Includes a bounded upload path, local container setup and automated tests.
+
+**Current status:** Local service; hardened file ingestion and access configuration, with passing CI and a container build. Public multi-user deployment requires document isolation and operations validation.
 
 [Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
@@ -17,7 +19,7 @@
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
@@ -50,19 +52,19 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- 📄 **Upload any PDF or TXT document** — instantly indexed
-- 🔍 **Semantic search** via ChromaDB + sentence-transformers embeddings
-- 🤖 **Free LLM inference** — google/flan-t5-base, no API key needed
-- 💬 **Chat history** maintained across sessions
-- 📚 **Source attribution** — see which document sections were used
-- 🚀 **FastAPI backend** + **Streamlit UI** 
-- 🐳 **Docker Compose** — one-command startup
+- **Upload any PDF or TXT document** — instantly indexed
+- **Semantic search** via ChromaDB + sentence-transformers embeddings
+- **Free LLM inference** — google/flan-t5-base, no API key needed
+- **Chat history** maintained across sessions
+- **Source attribution** — see which document sections were used
+- **FastAPI backend** + **Streamlit UI** 
+- **Docker Compose** — one-command startup
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |-----------|-----------|
@@ -77,7 +79,7 @@
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Clone
@@ -102,7 +104,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 ### POST `/upload` — Upload Document
 ```bash
@@ -132,7 +134,7 @@ Response:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 neuro-agent/
@@ -155,7 +157,7 @@ neuro-agent/
 
 ---
 
-## 📜 License
+## License
 
 MIT License — see [LICENSE](LICENSE)
 

@@ -15,7 +15,7 @@ A FastAPI retrieval service that ingests documents, splits text into chunks, ind
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker)](https://docker.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Production-grade RAG chatbot** that lets you upload documents (PDF/TXT) and ask questions in natural language — powered by LangChain, ChromaDB vector database, and open-source HuggingFace models. **No API key required.**
+> **Containerized RAG chatbot** that lets you upload documents (PDF/TXT) and ask questions in natural language — powered by LangChain, ChromaDB vector database, and open-source HuggingFace models. **No API key required.**
 
 ---
 
@@ -23,7 +23,7 @@ A FastAPI retrieval service that ingests documents, splits text into chunks, ind
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│                     NeuroAgent RAG Pipeline                       │
+│                     NexusRAG RAG Pipeline                       │
 │                                                                  │
 │  PDF/TXT Document                                                │
 │       │                                                          │
@@ -54,7 +54,7 @@ A FastAPI retrieval service that ingests documents, splits text into chunks, ind
 
 ## Features
 
-- **Upload any PDF or TXT document** — instantly indexed
+- **Upload a bounded PDF or TXT document** — instantly indexed
 - **Semantic search** via ChromaDB + sentence-transformers embeddings
 - **Free LLM inference** — google/flan-t5-base, no API key needed
 - **Chat history** maintained across sessions
@@ -83,8 +83,8 @@ A FastAPI retrieval service that ingests documents, splits text into chunks, ind
 
 ```bash
 # 1. Clone
-git clone https://github.com/HasnainChavhan/neuro-agent
-cd neuro-agent
+git clone https://github.com/HasnainChavhan/nexusrag
+cd nexusrag
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -137,7 +137,7 @@ Response:
 ## Project Structure
 
 ```
-neuro-agent/
+nexusrag/
 ├── src/
 │   ├── config.py               # Configuration settings
 │   ├── document_processor.py   # PDF/TXT loading & chunking
